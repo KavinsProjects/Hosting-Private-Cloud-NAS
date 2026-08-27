@@ -1,0 +1,78 @@
+/* Compact monochrome system for the guide. */
+#root {
+  width: 100%;
+  max-width: none;
+  border: 0;
+  text-align: left;
+}
+
+.nas-shell {
+  padding: 56px 24px;
+  background: #f1f1f1;
+  color: #1d1d1f;
+}
+
+.nas-paper {
+  max-width: 980px !important;
+  border: 1px solid #c7c7c9;
+  border-radius: 12px !important;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.16), 0 2px 8px rgba(0, 0, 0, 0.08) !important;
+}
+
+.nas-binding,
+.nas-margin,
+.nas-lines {
+  display: none !important;
+}
+
+.nas-content {
+  padding: 48px 72px 44px 100px !important;
+}
+
+.nas-header {
+  border-bottom-color: #1d1d1f !important;
+  padding-bottom: 28px !important;
+  margin-bottom: 28px !important;
+}
+
+.nas-header h1 {
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif !important;
+  font-size: clamp(32px, 5vw, 52px) !important;
+  font-weight: 700 !important;
+  letter-spacing: -2px !important;
+  line-height: 1.04 !important;
+}
+
+.nas-header p,
+.nas-section p,
+.nas-section li,
+.nas-branch p,
+.nas-branch ol,
+.nas-note {
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif !important;
+}
+
+.nas-header p { max-width: 650px; }
+.nas-section { margin-bottom: 30px !important; }
+.nas-section h2 { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif !important; }
+.nas-section > div { margin-left: 0 !important; }
+.nas-section h2 > span { background: #1d1d1f !important; color: #fff !important; border-color: #1d1d1f !important; }
+.nas-section ul { padding-left: 22px !important; }
+.nas-section li { margin-bottom: 4px !important; }
+.nas-branch { margin: 14px 0 !important; }
+.nas-branch > div:last-child { background: #f7f7f7 !important; border-color: #d2d2d7 !important; }
+.nas-code { background: #1d1d1f !important; border-color: #1d1d1f !important; }
+.nas-code > div { min-width: 0; align-items: flex-start !important; }
+.nas-code code { min-width: 0; flex: 1 1 auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+.nas-code button { margin-top: 1px; }
+.nas-note { border-left-color: #1d1d1f !important; background: #f5f5f7 !important; border-radius: 0 5px 5px 0 !important; font-style: normal !important; }
+.nas-footer { border-top-color: #1d1d1f !important; }
+.nas-footer a { color: #1d1d1f !important; }
+
+@media (max-width: 700px) {
+  .nas-shell { padding: 20px 10px; }
+  .nas-content { padding: 32px 24px 30px 46px !important; }
+  .nas-paper > div:first-child { left: 8px !important; width: 22px !important; }
+  .nas-paper > div:nth-child(2) { left: 34px !important; }
+  .nas-header h1 { letter-spacing: -1.3px !important; }
+}
