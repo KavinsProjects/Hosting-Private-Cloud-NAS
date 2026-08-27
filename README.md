@@ -1,4 +1,6 @@
 # Getting Started with a NAS — Complete Setup Guide
+<img width="1080" height="649" alt="HIAwsPuaoAAfHsq" src="https://github.com/user-attachments/assets/940c82ca-b133-43da-b7b6-52fa96d38a2c" />
+
 
 Building your own NAS (Network Attached Storage) is a great way to create your own private cloud for storing files, backups, photos, and other data.
 
@@ -337,3 +339,5 @@ sudo tailscale serve --bg --https=443 http://localhost:80
 - rpi-clone: https://rpi-clone.jeffgeerling.com/
 - Nextcloud: https://nextcloud.com/install/
 - Tailscale: https://tailscale.com/download/
+
+
