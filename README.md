@@ -1,8 +1,10 @@
 
-🛡️ **Project Stack & Compatibility:**
-![Linux](https://shields.io)
-![Raspberry Pi](https://shields.io)
-![Nextcloud](https://shields.io)
+![Static Badge](https://img.shields.io/badge/linux-yellow)
+![Static Badge](https://img.shields.io/badge/RaspberryPi-red)
+![Static Badge](https://img.shields.io/badge/nextcloud-blue)
+![Static Badge](https://img.shields.io/badge/MIT-while)
+
+
 
 
 ---
