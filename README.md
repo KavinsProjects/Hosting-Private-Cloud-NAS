@@ -1,3 +1,11 @@
+
+🛡️ **Project Stack & Compatibility:**
+![Linux](https://shields.io)
+![Raspberry Pi](https://shields.io)
+![Nextcloud](https://shields.io)
+
+---
+
 # Getting Started with a NAS — Complete Setup Guide
 <img width="1080" height="649" alt="HIAwsPuaoAAfHsq" src="https://github.com/user-attachments/assets/940c82ca-b133-43da-b7b6-52fa96d38a2c" />
 
